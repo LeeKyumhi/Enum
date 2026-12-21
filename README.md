@@ -9,7 +9,7 @@
 ## 파일
 | 파일 | 내용 |
 |---|---|
-| `src/SeasonPractice.java` | 요일 상수를 정의한 enum |
+| `src/Weekday.java` | 요일 상수를 정의한 enum |
 | `src/Main.java` | IntelliJ 기본 Main (1부터 5까지 출력) |
 
 ## 실행

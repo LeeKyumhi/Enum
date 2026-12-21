@@ -1,4 +1,4 @@
-public enum Whether {
+public enum Weekday {
     MONDAY,
     TUESDAY,
     WEDNESDAY,
